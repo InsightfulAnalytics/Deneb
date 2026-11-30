@@ -10,7 +10,7 @@ that runs the template file itself and checks every cell.
 Once, from `tools/`:
 
 ```bash
-npm install        # vega and vega-lite, pinned to the Deneb bundle
+bun install        # vega and vega-lite, pinned to the Deneb bundle
 ```
 
 The gates import vega and vega-lite from `tools/node_modules`. The generators need Python 3.9 or

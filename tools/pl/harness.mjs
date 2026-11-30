@@ -9,7 +9,7 @@
 // so a gate also proves that the alias block isolates the transform chain from whatever the
 // user's fields are called.
 //
-// vega and vega-lite resolve from tools/node_modules (run `npm install` in tools/ once).
+// vega and vega-lite resolve from tools/node_modules (run `bun install` in tools/ once).
 import { readFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
