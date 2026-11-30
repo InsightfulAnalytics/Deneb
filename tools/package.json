@@ -8,9 +8,9 @@
     "render": "node check-templates.mjs --render out"
   },
   "devDependencies": {
-    "ajv": "8.17.1",
+    "ajv": "8.20.0",
     "ajv-formats": "3.0.1",
-    "sharp": "0.34.5",
+    "sharp": "0.35.5",
     "vega": "6.4.0",
     "vega-lite": "6.4.3"
   }

@@ -161,7 +161,7 @@ python tools/showcase/crop_previews.py <shots> --embed    # also embeds the thum
   legible. The template file is edited in place, not re-serialised.
 - `--only <slug> [...]` redoes just those templates (or `dashboard`) and leaves every other
   preview and thumbnail untouched, so a one-template change makes a one-template diff.
-- It needs Pillow (`pip install pillow`). Run `npm run check` in `tools/` afterwards.
+- It needs Pillow (`pip install pillow`). Run `bun run check` in `tools/` afterwards.
 
 ## After a build, in Power BI Desktop
 

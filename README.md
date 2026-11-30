@@ -179,9 +179,9 @@ To check the templates:
 
 ```bash
 cd tools
-npm ci
-npm run check     # validate all templates, run them against their sample data, and check the master list
-npm run render    # also write SVG and PNG renders to tools/out/
+bun install --frozen-lockfile
+bun run check     # validate all templates, run them against their sample data, and check the master list
+bun run render    # also write SVG and PNG renders to tools/out/
 ```
 
 ## Where the old files went
